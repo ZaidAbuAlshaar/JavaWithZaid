@@ -2,7 +2,7 @@
 
 Interactive Java learning platform by **Zaid Abu Alshaar** (زيد أبو الشعر).
 
-Live site: [https://java.zaiddev.com/](https://java.zaiddev.com/)
+Live site: [https://zaidabualshaar.github.io/JavaWithZaid.github.io/](https://zaidabualshaar.github.io/JavaWithZaid.github.io/)
 
 ## Overview
 

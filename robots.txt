@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://java.zaiddev.com/sitemap.xml
+Sitemap: https://zaidabualshaar.github.io/JavaWithZaid.github.io/sitemap.xml
